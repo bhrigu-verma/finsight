@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+.next/
+out/
+.turbo/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Docker
+docker-compose.override.yml
+
+# ML Models (too large for git)
+ml/models/
+ml/data/raw/
+ml/data/processed/
+*.pt
+*.bin
+*.onnx
+*.safetensors
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.sql.bak
+pgdata/
+
+# MinIO data
+minio_data/
+
+# Coverage
+htmlcov/
+.coverage
+coverage.xml
+
+# Test
+.pytest_cache/
+.mypy_cache/
+.github/workflows

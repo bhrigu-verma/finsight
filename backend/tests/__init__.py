@@ -1,0 +1,1 @@
+"""FinSight tests package."""
